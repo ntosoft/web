@@ -131,7 +131,7 @@ a.card:hover,.card.hov:hover{border-color:var(--teal)}
 .cta p{font-size:17px;color:var(--muted);margin-top:10px}
 
 /* ---------- Kontakt ---------- */
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:start;padding-top:72px;padding-bottom:24px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:start;padding-top:72px;padding-bottom:96px}
 .mailbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px}
 .mailbox h2{font-size:22px}
 .mailbox p{color:var(--muted);margin-top:8px;font-size:15.5px}
